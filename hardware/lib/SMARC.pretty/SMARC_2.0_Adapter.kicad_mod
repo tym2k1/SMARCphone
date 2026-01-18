@@ -2121,7 +2121,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/lib/SMARC.3dshapes/CONN-SMD_AS0B826-S78B-7H.wrl"
 		(offset
-			(xyz 0 -0 0.6)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
