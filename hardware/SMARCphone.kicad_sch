@@ -1,0 +1,6733 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "52e17595-4898-434e-9340-2e4cdcba251f")
+	(paper "A3")
+	(lib_symbols
+		(symbol "SMARC:SMARC_2.0_Adapter"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 102.616 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SMARC_2.0_Adapter_1_1"
+				(rectangle
+					(start -6.35 101.6)
+					(end 6.35 -102.87)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin free line
+					(at -8.89 100.33 0)
+					(length 2.54)
+					(name "SMB_ALERT_1V8#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P1"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 99.06 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P2"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 97.79 0)
+					(length 2.54)
+					(name "CSI1_CK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P3"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 96.52 0)
+					(length 2.54)
+					(name "CSI1_CK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P4"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 95.25 0)
+					(length 2.54)
+					(name "GBE1_SDP"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P5"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 93.98 0)
+					(length 2.54)
+					(name "GBE0_SDP"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P6"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 92.71 0)
+					(length 2.54)
+					(name "CS1_RX0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P7"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 91.44 0)
+					(length 2.54)
+					(name "CS1_RX0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P8"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 90.17 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P9"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 88.9 0)
+					(length 2.54)
+					(name "CSI1_RX1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P10"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 87.63 0)
+					(length 2.54)
+					(name "CSI1_RX1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P11"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 86.36 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P12"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 85.09 0)
+					(length 2.54)
+					(name "CS1_RX2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P13"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 83.82 0)
+					(length 2.54)
+					(name "CS1_RX2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P14"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 82.55 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P15"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 81.28 0)
+					(length 2.54)
+					(name "CS1_RX3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P16"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 80.01 0)
+					(length 2.54)
+					(name "CS1_RX3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P17"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 78.74 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P18"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 77.47 0)
+					(length 2.54)
+					(name "GBE0_MDI3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P19"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 76.2 0)
+					(length 2.54)
+					(name "GBE0_MDI3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P20"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 74.93 0)
+					(length 2.54)
+					(name "GBE0_LINK100#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P21"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 73.66 0)
+					(length 2.54)
+					(name "GBE0_LINK1000#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P22"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 72.39 0)
+					(length 2.54)
+					(name "GBE0_MDI2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P23"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 71.12 0)
+					(length 2.54)
+					(name "GBE0_MDI2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P24"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 69.85 0)
+					(length 2.54)
+					(name "GBE0_LINK_ACT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P25"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 68.58 0)
+					(length 2.54)
+					(name "GBE0_MDI1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P26"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 67.31 0)
+					(length 2.54)
+					(name "GBE0_MDI1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P27"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 66.04 0)
+					(length 2.54)
+					(name "GBE0_CTREF"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P28"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 64.77 0)
+					(length 2.54)
+					(name "GBE0_MDI0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P29"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 63.5 0)
+					(length 2.54)
+					(name "GBE0_MDI0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P30"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 62.23 0)
+					(length 2.54)
+					(name "SPI0-CS1#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P31"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 60.96 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P32"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 59.69 0)
+					(length 2.54)
+					(name "SDIO_WP"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P33"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 58.42 0)
+					(length 2.54)
+					(name "SDIO_CMD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P34"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 57.15 0)
+					(length 2.54)
+					(name "SDIO_CD#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P35"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 55.88 0)
+					(length 2.54)
+					(name "SDIO_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P36"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 54.61 0)
+					(length 2.54)
+					(name "SDIO_PWR_EM"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P37"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 53.34 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P38"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 52.07 0)
+					(length 2.54)
+					(name "SDIO_D0"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P39"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 50.8 0)
+					(length 2.54)
+					(name "SDIO_D1"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P40"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 49.53 0)
+					(length 2.54)
+					(name "SDIO_D2"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P41"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 48.26 0)
+					(length 2.54)
+					(name "SDIO_D3"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P42"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 46.99 0)
+					(length 2.54)
+					(name "SPI0_CS0#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P43"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 45.72 0)
+					(length 2.54)
+					(name "SPI0_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P44"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 44.45 0)
+					(length 2.54)
+					(name "SPI0_DIN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P45"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 43.18 0)
+					(length 2.54)
+					(name "SPI0_DO"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P46"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 41.91 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P47"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 40.64 0)
+					(length 2.54)
+					(name "SATA_TX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P48"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 39.37 0)
+					(length 2.54)
+					(name "SATA_TX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P49"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 38.1 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P50"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 36.83 0)
+					(length 2.54)
+					(name "SATA_RX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P51"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 35.56 0)
+					(length 2.54)
+					(name "SATA_RX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P52"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 34.29 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P53"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 33.02 0)
+					(length 2.54)
+					(name "ESPI_CS0#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P54"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 31.75 0)
+					(length 2.54)
+					(name "ESPI_CS1#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P55"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 30.48 0)
+					(length 2.54)
+					(name "ESPI_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P56"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 29.21 0)
+					(length 2.54)
+					(name "ESPI_IO_0"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P57"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 27.94 0)
+					(length 2.54)
+					(name "ESPI_IO_1"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P58"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 26.67 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P59"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 25.4 0)
+					(length 2.54)
+					(name "USB0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P60"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 24.13 0)
+					(length 2.54)
+					(name "USB0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P61"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 22.86 0)
+					(length 2.54)
+					(name "USB0_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P62"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 21.59 0)
+					(length 2.54)
+					(name "USB0_VBUS_DET"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P63"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 20.32 0)
+					(length 2.54)
+					(name "USB0_OTG_ID"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P64"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 19.05 0)
+					(length 2.54)
+					(name "USB1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P65"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 17.78 0)
+					(length 2.54)
+					(name "USB1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P66"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 16.51 0)
+					(length 2.54)
+					(name "USB1_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P67"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 15.24 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P68"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 13.97 0)
+					(length 2.54)
+					(name "USB2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P69"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 12.7 0)
+					(length 2.54)
+					(name "USB2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P70"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 11.43 0)
+					(length 2.54)
+					(name "USB2_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P71"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 10.16 0)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P72"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 8.89 0)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P73"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 7.62 0)
+					(length 2.54)
+					(name "USB3_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P74"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "PCIE_A_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P75"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "USB4_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P76"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P77"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P78"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P79"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -3.81 0)
+					(length 2.54)
+					(name "PCIE_C_REFCK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P80"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "PCIE_C_REFCK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P81"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P82"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -7.62 0)
+					(length 2.54)
+					(name "PCIE_A_REFCK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P83"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -8.89 0)
+					(length 2.54)
+					(name "PCIE_A_REFCK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P84"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -10.16 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P85"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -11.43 0)
+					(length 2.54)
+					(name "PCIE_A_RX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P86"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -12.7 0)
+					(length 2.54)
+					(name "PCIE_A_RX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P87"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -13.97 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P88"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -15.24 0)
+					(length 2.54)
+					(name "PCIE_A_TX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P89"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -16.51 0)
+					(length 2.54)
+					(name "PCIE_A_TX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P90"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -17.78 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P91"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -19.05 0)
+					(length 2.54)
+					(name "HDMI_D2+/DP1_LANE0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P92"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -20.32 0)
+					(length 2.54)
+					(name "HDMI_D2-/DP1_LANE0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P93"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -21.59 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P94"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -22.86 0)
+					(length 2.54)
+					(name "HDMI_D1+/DP1_LANE1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P95"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -24.13 0)
+					(length 2.54)
+					(name "HDMI_D1-/DP1_LANE1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P96"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -25.4 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P97"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -26.67 0)
+					(length 2.54)
+					(name "HDMI_D0+/DP1_LANE2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P98"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -27.94 0)
+					(length 2.54)
+					(name "HDMI_D0-/DP1_LANE2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P99"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -29.21 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "100"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -30.48 0)
+					(length 2.54)
+					(name "HDMI_CK+/DP1_LANE3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P101"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -31.75 0)
+					(length 2.54)
+					(name "HDMI_CK-/DP1_LANE3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P102"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -33.02 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "103"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -34.29 0)
+					(length 2.54)
+					(name "HDMI_HPD/DP1_HPD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P104"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -35.56 0)
+					(length 2.54)
+					(name "HDMI_CTRL_CK/DP1_AUX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P105"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -36.83 0)
+					(length 2.54)
+					(name "HDMI_CTRL_DAT/DP1_AUX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "P106"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -38.1 0)
+					(length 2.54)
+					(name "DP1_AUX_SEL"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "107"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -39.37 0)
+					(length 2.54)
+					(name "GPIO0/CAM0_PWR#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "108"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -40.64 0)
+					(length 2.54)
+					(name "GPIO1/CAM1_PWR#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "109"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -41.91 0)
+					(length 2.54)
+					(name "GPIO2/CAM0_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "110"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -43.18 0)
+					(length 2.54)
+					(name "GPIO3/CAM1_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "111"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -44.45 0)
+					(length 2.54)
+					(name "GPIO4/HDA_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "112"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -45.72 0)
+					(length 2.54)
+					(name "GPIO5/PWM_OUT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "113"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -46.99 0)
+					(length 2.54)
+					(name "GPIO6/TACHIN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "114"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -48.26 0)
+					(length 2.54)
+					(name "GPIO7"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "115"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -49.53 0)
+					(length 2.54)
+					(name "GPIO8"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "116"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -50.8 0)
+					(length 2.54)
+					(name "GPIO9"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "117"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -52.07 0)
+					(length 2.54)
+					(name "GPIO10"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "118"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -53.34 0)
+					(length 2.54)
+					(name "GPIO11"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "119"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -54.61 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "120"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -55.88 0)
+					(length 2.54)
+					(name "I2C_PM_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "121"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -57.15 0)
+					(length 2.54)
+					(name "I2C_PM_DAT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "122"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -58.42 0)
+					(length 2.54)
+					(name "BOOT_SEL0#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "123"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -59.69 0)
+					(length 2.54)
+					(name "BOOT_SEL1#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "124"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -60.96 0)
+					(length 2.54)
+					(name "BOOT_SEL2#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "125"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -62.23 0)
+					(length 2.54)
+					(name "RESET_OUT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "126"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -63.5 0)
+					(length 2.54)
+					(name "RESET_IN#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "127"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -64.77 0)
+					(length 2.54)
+					(name "POWER_BTN#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "128"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -66.04 0)
+					(length 2.54)
+					(name "SER0_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "129"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -67.31 0)
+					(length 2.54)
+					(name "SER0_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "130"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -68.58 0)
+					(length 2.54)
+					(name "SER0_RTS#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "131"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -69.85 0)
+					(length 2.54)
+					(name "SER0_CTS#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "132"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -71.12 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "133"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -72.39 0)
+					(length 2.54)
+					(name "SER1_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "134"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -73.66 0)
+					(length 2.54)
+					(name "SER1_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "135"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -74.93 0)
+					(length 2.54)
+					(name "SER2_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "136"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -76.2 0)
+					(length 2.54)
+					(name "SER2_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "137"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -77.47 0)
+					(length 2.54)
+					(name "SER2_RTS#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "138"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -78.74 0)
+					(length 2.54)
+					(name "SER2_CTS#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "139"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -80.01 0)
+					(length 2.54)
+					(name "SER3_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "140"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -81.28 0)
+					(length 2.54)
+					(name "SER3_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "141"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -82.55 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "142"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -83.82 0)
+					(length 2.54)
+					(name "CAN0_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "143"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -85.09 0)
+					(length 2.54)
+					(name "CAN0_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "144"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -86.36 0)
+					(length 2.54)
+					(name "CAN1_TX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "145"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -87.63 0)
+					(length 2.54)
+					(name "CAN1_RX"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "146"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -88.9 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "147"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -90.17 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "148"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -91.44 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "149"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -92.71 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "150"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -93.98 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "151"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -95.25 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "152"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -96.52 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "153"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -97.79 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "154"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -99.06 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "155"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at -8.89 -100.33 0)
+					(length 2.54)
+					(name "VDD_IN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "156"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 100.33 180)
+					(length 2.54)
+					(name "CSI1_TX+/I2C_CAM1_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 99.06 180)
+					(length 2.54)
+					(name "CSI1_TX-/I2C_CAM1_DAT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 97.79 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S3"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 96.52 180)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S4"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 95.25 180)
+					(length 2.54)
+					(name "CSI0_TX-/I2C_CAM0_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S5"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 93.98 180)
+					(length 2.54)
+					(name "CAM_MCK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S6"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 92.71 180)
+					(length 2.54)
+					(name "CSI0_TX+/I2C_CAM0_DAT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S7"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 91.44 180)
+					(length 2.54)
+					(name "CSI0_CK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S8"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 90.17 180)
+					(length 2.54)
+					(name "CSI0_CK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S9"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 88.9 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S10"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 87.63 180)
+					(length 2.54)
+					(name "CSI0_RX0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S11"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 86.36 180)
+					(length 2.54)
+					(name "CSI0_RX0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S11"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 85.09 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S13"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 83.82 180)
+					(length 2.54)
+					(name "CSI0_RX1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S14"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 82.55 180)
+					(length 2.54)
+					(name "CSI0_RX1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S15"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 81.28 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S16"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 80.01 180)
+					(length 2.54)
+					(name "GBE1_MDI0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S17"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 78.74 180)
+					(length 2.54)
+					(name "GBE1_MDI0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S18"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 77.47 180)
+					(length 2.54)
+					(name "GBE1_LINK100#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S19"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 76.2 180)
+					(length 2.54)
+					(name "GBE1_MDI1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S20"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 74.93 180)
+					(length 2.54)
+					(name "GBE1_MDI1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S21"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 73.66 180)
+					(length 2.54)
+					(name "GBE1_LINK1000#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S22"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 72.39 180)
+					(length 2.54)
+					(name "GBE1_MDI2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S23"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 71.12 180)
+					(length 2.54)
+					(name "GBE1_MDI2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S24"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 69.85 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S25"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 68.58 180)
+					(length 2.54)
+					(name "GBE1_MDI3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S26"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 67.31 180)
+					(length 2.54)
+					(name "GBE1_MDI3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S27"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 66.04 180)
+					(length 2.54)
+					(name "GBE1_CTREF"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S28"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 64.77 180)
+					(length 2.54)
+					(name "PCIE_D_TX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S29"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 63.5 180)
+					(length 2.54)
+					(name "PCIE_D_TX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S30"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 62.23 180)
+					(length 2.54)
+					(name "GBE1_LINK_ACT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S31"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 60.96 180)
+					(length 2.54)
+					(name "PCIE_D_RX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S32"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 59.69 180)
+					(length 2.54)
+					(name "PCIE_D_RX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S33"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 58.42 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S34"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 57.15 180)
+					(length 2.54)
+					(name "USB4+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S35"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 55.88 180)
+					(length 2.54)
+					(name "USB4-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S36"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 54.61 180)
+					(length 2.54)
+					(name "USB3_VBUS_DET"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S37"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 53.34 180)
+					(length 2.54)
+					(name "AUDIO_MCK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S38"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 52.07 180)
+					(length 2.54)
+					(name "I2S0_LRCK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S39"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 50.8 180)
+					(length 2.54)
+					(name "I2S0_SDOUT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S40"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 49.53 180)
+					(length 2.54)
+					(name "I2S0_SDIN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S41"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 48.26 180)
+					(length 2.54)
+					(name "I2S0_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S42"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 46.99 180)
+					(length 2.54)
+					(name "ESPI_ALERT0#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S43"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 45.72 180)
+					(length 2.54)
+					(name "ESPI_ALERT1#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S44"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 44.45 180)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S45"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 43.18 180)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S46"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 41.91 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S47"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 40.64 180)
+					(length 2.54)
+					(name "I2C_GP_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S48"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 39.37 180)
+					(length 2.54)
+					(name "I2C_GP_DAT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S49"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 38.1 180)
+					(length 2.54)
+					(name "HDA_SYNC/I2S2_LRCK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S50"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 36.83 180)
+					(length 2.54)
+					(name "HDA_SDO/I2S2_SDOUT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S51"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 35.56 180)
+					(length 2.54)
+					(name "HDA_SDI/I2S2_SDIN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S52"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 34.29 180)
+					(length 2.54)
+					(name "HDA_CK/I2S2_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S53"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 33.02 180)
+					(length 2.54)
+					(name "SATA_ACT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S54"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 31.75 180)
+					(length 2.54)
+					(name "USB5_EN_OC#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S55"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 30.48 180)
+					(length 2.54)
+					(name "ESPI_IO_2"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S56"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 29.21 180)
+					(length 2.54)
+					(name "ESPI_IO_3"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S57"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 27.94 180)
+					(length 2.54)
+					(name "ESPI_RESET#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S58"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 26.67 180)
+					(length 2.54)
+					(name "USB5+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S59"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 25.4 180)
+					(length 2.54)
+					(name "USB5-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S60"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 24.13 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S61"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 22.86 180)
+					(length 2.54)
+					(name "USB3_SSTX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S62"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 21.59 180)
+					(length 2.54)
+					(name "USB3_SSTX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S63"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 20.32 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S64"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 19.05 180)
+					(length 2.54)
+					(name "USB3_SSRX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S65"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 17.78 180)
+					(length 2.54)
+					(name "USB3_SSRX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S66"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 16.51 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S67"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 15.24 180)
+					(length 2.54)
+					(name "USB3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S68"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 13.97 180)
+					(length 2.54)
+					(name "USB3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S69"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 12.7 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S70"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 11.43 180)
+					(length 2.54)
+					(name "USB2_SSTX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S71"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 10.16 180)
+					(length 2.54)
+					(name "USB2_SSTX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S72"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 8.89 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S73"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 7.62 180)
+					(length 2.54)
+					(name "USB2_SSRX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S74"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 6.35 180)
+					(length 2.54)
+					(name "USB2_SSRX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S75"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "PCIE_B_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S76"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 1.27 180)
+					(length 2.54)
+					(name "PCIE_C_RST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S77"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "PCIE_C_RX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S78"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -1.27 180)
+					(length 2.54)
+					(name "PCIE_C_RX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S79"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S80"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -3.81 180)
+					(length 2.54)
+					(name "PCIE_C_TX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S81"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -5.08 180)
+					(length 2.54)
+					(name "PCIE_C_TX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S82"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -6.35 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S83"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -7.62 180)
+					(length 2.54)
+					(name "PCIE_B_REFCK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S84"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -8.89 180)
+					(length 2.54)
+					(name "PCIE_B_REFCK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S85"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -10.16 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S86"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -11.43 180)
+					(length 2.54)
+					(name "PCIE_B_RX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S87"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -12.7 180)
+					(length 2.54)
+					(name "PCIE_B_RX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S88"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -13.97 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S89"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -15.24 180)
+					(length 2.54)
+					(name "PCIE_B_TX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S90"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -16.51 180)
+					(length 2.54)
+					(name "PCIE_B_TX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S91"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -17.78 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S92"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -19.05 180)
+					(length 2.54)
+					(name "DP0_LANE0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S93"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -20.32 180)
+					(length 2.54)
+					(name "DP0_LANE0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S94"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -21.59 180)
+					(length 2.54)
+					(name "DP0_AUX_SEL"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S95"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -22.86 180)
+					(length 2.54)
+					(name "DP0_LANE1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S96"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -24.13 180)
+					(length 2.54)
+					(name "DP0_LANE1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S97"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -25.4 180)
+					(length 2.54)
+					(name "DP0_HPD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S98"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -26.67 180)
+					(length 2.54)
+					(name "DP0_LANE2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S99"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -27.94 180)
+					(length 2.54)
+					(name "DP0_LANE2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S100"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -29.21 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S101"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -30.48 180)
+					(length 2.54)
+					(name "DP0_LANE3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S102"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -31.75 180)
+					(length 2.54)
+					(name "DP0_LANE3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S103"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -33.02 180)
+					(length 2.54)
+					(name "USB3_OTG_ID"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S104"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -34.29 180)
+					(length 2.54)
+					(name "DP0_AUX+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S105"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -35.56 180)
+					(length 2.54)
+					(name "DP0_AUX-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S106"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -36.83 180)
+					(length 2.54)
+					(name "LCD1_BKLT_ENG"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S107"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -38.1 180)
+					(length 2.54)
+					(name "LVDS1_CK+/eDP1_AUX+/DSI1_CLK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S108"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -39.37 180)
+					(length 2.54)
+					(name "LVDS1_CK-/eDP1_AUX-/DSI1_CLK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S109"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -40.64 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S110"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -41.91 180)
+					(length 2.54)
+					(name "LVDS1_0+/eDP1_TX0+/DSI1_D0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S111"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -43.18 180)
+					(length 2.54)
+					(name "LVDS1_0-/eDP1_TX0-/DSI1_D0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S112"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -44.45 180)
+					(length 2.54)
+					(name "eDP1_HPD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S113"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -45.72 180)
+					(length 2.54)
+					(name "LVDS1_1+/eDP1_TX1+/DSI1_D1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S114"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -46.99 180)
+					(length 2.54)
+					(name "LVDS1_1-/eDP1_TX1-/DSI1_D1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S115"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -48.26 180)
+					(length 2.54)
+					(name "LCD1_VDD_EN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S116"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -49.53 180)
+					(length 2.54)
+					(name "LVDS1_2+/eDP1_TX2+/DSI1_D2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S117"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -50.8 180)
+					(length 2.54)
+					(name "LVDS1_2-/eDP1_TX20/DSI1_D2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S118"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -52.07 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S119"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -53.34 180)
+					(length 2.54)
+					(name "LVDS1_3+/eDP1_TX3+/DSI1_D3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S120"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -54.61 180)
+					(length 2.54)
+					(name "LVDS1_3-/eDP1_TX3-/DSI1_D3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S121"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -55.88 180)
+					(length 2.54)
+					(name "LCD1_BKLT_PWM"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S122"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -57.15 180)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S123"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -58.42 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S124"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -59.69 180)
+					(length 2.54)
+					(name "LVDS0_0+/eDP0_TX0+/DSI0_D0+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S125"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -60.96 180)
+					(length 2.54)
+					(name "LVDS0_0-/eDP0_TX0-/DSI0_D0-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S126"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -62.23 180)
+					(length 2.54)
+					(name "LCD0_BKLT_EN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S127"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -63.5 180)
+					(length 2.54)
+					(name "LVDS0_1+/eDP0_TX1+/DSI0_D1+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S128"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -64.77 180)
+					(length 2.54)
+					(name "LVDS0_1-/eDP0_TX1-/DSI0_D1-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S129"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -66.04 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S130"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -67.31 180)
+					(length 2.54)
+					(name "LVDS0_2+/eDP0_TX2+/DSI0_D2+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S131"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -68.58 180)
+					(length 2.54)
+					(name "LVDS0_2-/eDP0_TX2-/DSI0_D2-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S132"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -69.85 180)
+					(length 2.54)
+					(name "LCD0_VDD_EN"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S133"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -71.12 180)
+					(length 2.54)
+					(name "LVDS0_CK+/eDP0_AUX+/DSI0_CLK+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S134"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -72.39 180)
+					(length 2.54)
+					(name "LVDS0_CK-/eDP0_AUX-/DSI0_CLK-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S135"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -73.66 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S136"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -74.93 180)
+					(length 2.54)
+					(name "LVDS0_3+/eDP0_TX+/DSI0_D3+"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S137"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -76.2 180)
+					(length 2.54)
+					(name "LVDS0_3-/eDP0_TX-/DSI0_D3-"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S138"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -77.47 180)
+					(length 2.54)
+					(name "I2C_LCD_CK"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S139"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -78.74 180)
+					(length 2.54)
+					(name "I2C_LCD_DAT"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S140"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -80.01 180)
+					(length 2.54)
+					(name "LCD0_BKLT_PWM"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S141"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -81.28 180)
+					(length 2.54)
+					(name "RSVD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S142"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -82.55 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S143"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -83.82 180)
+					(length 2.54)
+					(name "eDP0_HPD"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S144"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -85.09 180)
+					(length 2.54)
+					(name "WDT_TIME_OUT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S145"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -86.36 180)
+					(length 2.54)
+					(name "PCIE_WAKE#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S146"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -87.63 180)
+					(length 2.54)
+					(name "VDD_RTC"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S147"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -88.9 180)
+					(length 2.54)
+					(name "LID#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S148"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -90.17 180)
+					(length 2.54)
+					(name "SLEEP#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S149"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -91.44 180)
+					(length 2.54)
+					(name "VIN_PWR_BAD#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S150"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -92.71 180)
+					(length 2.54)
+					(name "CHARGING#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S151"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -93.98 180)
+					(length 2.54)
+					(name "CHARGER_PRSNT#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S152"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -95.25 180)
+					(length 2.54)
+					(name "CARRIER_STBY#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S153"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -96.52 180)
+					(length 2.54)
+					(name "CARRIER_PWR_ON"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S154"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -97.79 180)
+					(length 2.54)
+					(name "FORCE_RECOV#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S155"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -99.06 180)
+					(length 2.54)
+					(name "BATLOW#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S156"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -100.33 180)
+					(length 2.54)
+					(name "TEST#"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S157"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin free line
+					(at 8.89 -101.6 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "S158"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "SMARC:SMARC_2.0_Adapter")
+		(at 190.5 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a50a408-577d-4415-bc7b-f9c1830f357f")
+		(property "Reference" "U1"
+			(at 190.5 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 190.5 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SMARC:SMARC_2.0_Adapter"
+			(at 190.5 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "S68"
+			(uuid "21ff6b5f-45f3-4724-85db-4592e310cde1")
+		)
+		(pin "S106"
+			(uuid "90ef4483-c473-4dc7-814a-2851f4bece8e")
+		)
+		(pin "S51"
+			(uuid "a2887bfc-fbcc-41f1-a764-8f06f78ca3ad")
+		)
+		(pin "S70"
+			(uuid "e4179b9b-9279-4149-8eb6-6a831be96ff8")
+		)
+		(pin "S73"
+			(uuid "1671222e-aeb5-49b7-adad-86cad2c9a568")
+		)
+		(pin "P95"
+			(uuid "dcb2572c-6493-41b8-802e-78db34076815")
+		)
+		(pin "S48"
+			(uuid "f0ee0090-8229-4a7a-b5a9-b326dd425e97")
+		)
+		(pin "135"
+			(uuid "a2d45faf-bd99-4918-9047-aac7c3347f32")
+		)
+		(pin "P12"
+			(uuid "e36f0fb3-05f2-427f-b3e7-7dafbe859063")
+		)
+		(pin "S98"
+			(uuid "282a90a5-c59d-4829-8e61-111d80d5483c")
+		)
+		(pin "S90"
+			(uuid "a894dda7-da29-46f8-9666-f54fdcafd4af")
+		)
+		(pin "P106"
+			(uuid "c6a3f638-6080-46b4-b71e-d34dc2ea8d92")
+		)
+		(pin "S72"
+			(uuid "8bbe6480-e174-489b-b46f-7c65827c3fab")
+		)
+		(pin "P104"
+			(uuid "156a92f0-d725-40df-b180-7954d5c20dc7")
+		)
+		(pin "S37"
+			(uuid "d1aeaecd-96b6-4ae0-877f-1f96af31f3c4")
+		)
+		(pin "S142"
+			(uuid "3c007bb7-f860-4318-bf9f-336b47a4da9d")
+		)
+		(pin "S69"
+			(uuid "19c6a2df-7341-45fe-8dec-419e6a7365d9")
+		)
+		(pin "P52"
+			(uuid "b0d04686-1173-4f98-b7d7-7ec5c7962271")
+		)
+		(pin "S89"
+			(uuid "4194d750-b441-472c-99a5-38844f92f350")
+		)
+		(pin "107"
+			(uuid "3ab6bfc4-4562-444e-a364-ecfd88ae0aaa")
+		)
+		(pin "S104"
+			(uuid "3d220e48-d556-41cb-bf32-39471bd5863f")
+		)
+		(pin "S38"
+			(uuid "9245ed55-b805-4708-9c4d-6672f11d0edf")
+		)
+		(pin "S103"
+			(uuid "17e1770e-dccc-4e83-8636-d2a3f09b440e")
+		)
+		(pin "S105"
+			(uuid "e4b25972-9c89-4d99-b0a2-65fe755617be")
+		)
+		(pin "103"
+			(uuid "44ece339-fe20-4ccb-b771-68c0a1c4501f")
+		)
+		(pin "P51"
+			(uuid "b33429b4-7188-429c-88f4-c96c30fff935")
+		)
+		(pin "P53"
+			(uuid "2fb0b74c-2ba8-4dbe-9625-818e2fc18746")
+		)
+		(pin "S7"
+			(uuid "3228a424-30d6-4662-aff2-4ab17bef67c4")
+		)
+		(pin "P55"
+			(uuid "d262ffb5-8a88-411e-b412-89fb28f83d07")
+		)
+		(pin "S46"
+			(uuid "c3ae3776-5860-4210-b289-3c25665baee9")
+		)
+		(pin "S49"
+			(uuid "fd702cfe-7502-4a34-8684-b4f15aa26fe3")
+		)
+		(pin "S47"
+			(uuid "cbd787b4-952d-4ac1-a277-2288d5f0b880")
+		)
+		(pin "S50"
+			(uuid "9e8e52d4-924b-481a-a83e-2e457a241755")
+		)
+		(pin "S141"
+			(uuid "7c239154-82b7-4da4-b69f-11c61e3fdfd9")
+		)
+		(pin "S97"
+			(uuid "ec50d017-2926-40a1-8c18-0ec80387de38")
+		)
+		(pin "S112"
+			(uuid "271d36cb-aade-464e-ae3e-13a089497b60")
+		)
+		(pin "S109"
+			(uuid "398cc959-cbb5-4283-94db-922013e27299")
+		)
+		(pin "P105"
+			(uuid "508e7d21-4f63-4b1f-a94a-ceafd1eaca52")
+		)
+		(pin "P56"
+			(uuid "02f44c77-2b5b-47ec-95dc-d623f3783da1")
+		)
+		(pin "S8"
+			(uuid "367a14de-6463-4954-8781-2537223dc6cb")
+		)
+		(pin "S88"
+			(uuid "1395aa3a-995f-4f6e-bb1f-6f5a96a675a9")
+		)
+		(pin "P86"
+			(uuid "108610fe-eed1-46e8-a3ef-14a69c72dc20")
+		)
+		(pin "P91"
+			(uuid "d81dc7f6-266f-41a7-86b6-8bbef0b577c5")
+		)
+		(pin "111"
+			(uuid "af6d3467-6eb0-473b-9906-ef9e5c97e801")
+		)
+		(pin "S107"
+			(uuid "8b797fc4-4b67-4282-b296-3335c3ce57ef")
+		)
+		(pin "S87"
+			(uuid "ca00711a-c768-40c6-bd1b-1095d141ca9e")
+		)
+		(pin "S86"
+			(uuid "339fe4b4-b36c-4270-9ed3-258532e44298")
+		)
+		(pin "P32"
+			(uuid "0f256a2d-cd27-444a-b0a1-1a2f43afd00f")
+		)
+		(pin "119"
+			(uuid "4a65b102-6c1f-4126-9aaf-dcfa7765f371")
+		)
+		(pin "P31"
+			(uuid "184c1541-9007-4a44-acc8-e62e598f23d8")
+		)
+		(pin "S143"
+			(uuid "9144d1e6-e850-4e70-b87d-c5fc2e9302f7")
+		)
+		(pin "S129"
+			(uuid "9038cc6a-ef60-4b33-93a8-971c6cf6b912")
+		)
+		(pin "S110"
+			(uuid "33fdec7f-e4af-4f50-a968-8dd2f5fe6dfe")
+		)
+		(pin "P82"
+			(uuid "21499c94-7872-430b-8078-198bdbf1de46")
+		)
+		(pin "P70"
+			(uuid "318d0ba6-4dd0-4c31-be67-410949c36676")
+		)
+		(pin "134"
+			(uuid "8a15d437-07a3-47fa-b4c9-225d91707505")
+		)
+		(pin "136"
+			(uuid "4b2fef40-1a3e-4025-ab94-56fec85696a4")
+		)
+		(pin "S9"
+			(uuid "ac28199b-4337-4a74-8a9c-cd5631d4fd45")
+		)
+		(pin "S13"
+			(uuid "5dc428bd-77ac-4d88-8b7a-b42384a37fa5")
+		)
+		(pin "P45"
+			(uuid "93b03945-8bcb-4135-8428-d61a9bdf85e3")
+		)
+		(pin "S151"
+			(uuid "55209fef-7e64-453d-b6e2-ee5981546510")
+		)
+		(pin "S71"
+			(uuid "f8c6af82-0b80-4d4c-8de4-7663736d45d2")
+		)
+		(pin "P65"
+			(uuid "b34303c1-f055-4eef-a243-d0ab3e5d452a")
+		)
+		(pin "P61"
+			(uuid "1786d6ad-6a6b-4c5d-a83c-a8b7cf9fb73b")
+		)
+		(pin "P60"
+			(uuid "fa740b6f-1abe-4931-b609-64ce5f391ad3")
+		)
+		(pin "137"
+			(uuid "672eac25-bf4a-474c-883a-c76600009309")
+		)
+		(pin "109"
+			(uuid "75b0dad2-4d42-41a3-bdd6-12e01bfa888d")
+		)
+		(pin "P78"
+			(uuid "3e12aac2-8be1-4271-945f-ac52d8dee246")
+		)
+		(pin "S133"
+			(uuid "28c15903-1778-4ced-a486-42d098c55147")
+		)
+		(pin "S144"
+			(uuid "1f69202d-cc5e-4515-a231-aa85867540f8")
+		)
+		(pin "S52"
+			(uuid "6352d308-5294-4080-9b15-16c067f69c16")
+		)
+		(pin "P33"
+			(uuid "f4695377-638c-45ee-94d5-9bef2470c302")
+		)
+		(pin "P72"
+			(uuid "0e880672-0cfb-4f7b-8cb3-ae339a64c400")
+		)
+		(pin "P76"
+			(uuid "bc13c206-513d-46c8-a623-f6fbde41778b")
+		)
+		(pin "P81"
+			(uuid "cad42486-4fa0-44b4-b384-dae069b7c87b")
+		)
+		(pin "S74"
+			(uuid "3ef51173-a71a-46e0-8b38-68dfe612dd61")
+		)
+		(pin "S17"
+			(uuid "b7263887-1d76-4f07-ba86-a98ae5c99f54")
+		)
+		(pin "S113"
+			(uuid "687a07bb-090e-45fa-a1f9-d8400166cbd6")
+		)
+		(pin "P96"
+			(uuid "e9223643-f6c3-4064-a5b3-e5db7dcf5f99")
+		)
+		(pin "P79"
+			(uuid "48281d2a-5f9d-4985-ac32-ae71d57e0dbc")
+		)
+		(pin "152"
+			(uuid "6494e154-33f6-411d-8005-2c66ee25f0ad")
+		)
+		(pin "P9"
+			(uuid "91adacaa-47a5-4209-a99d-e27b739aaaab")
+		)
+		(pin "S125"
+			(uuid "4dc837ca-fb83-46a4-8a9d-002767c93f96")
+		)
+		(pin "S85"
+			(uuid "7adf6d85-2350-4109-87f2-c9ed2c124a41")
+		)
+		(pin "P92"
+			(uuid "94dff112-e4f3-44aa-8d8e-a7e8dcfba31f")
+		)
+		(pin "P94"
+			(uuid "37001ade-d436-4232-9114-9b75ebf75345")
+		)
+		(pin "S128"
+			(uuid "1fb3ee53-a9d8-4395-88f3-4d302d274b32")
+		)
+		(pin "S29"
+			(uuid "39ae5c66-dddd-44da-b2de-340f0303db47")
+		)
+		(pin "S114"
+			(uuid "1453229e-e164-4e05-b25b-a9095a5132f6")
+		)
+		(pin "P18"
+			(uuid "c49cafaa-2ae3-4c25-9048-b33b83a72175")
+		)
+		(pin "P69"
+			(uuid "a6264ed7-9cc0-4db3-95d0-97e2fca5b0d3")
+		)
+		(pin "S42"
+			(uuid "4407b421-dce2-48ac-ab42-82d479644921")
+		)
+		(pin "S136"
+			(uuid "dba24ea1-be96-4416-b895-5ee65b6956e1")
+		)
+		(pin "P16"
+			(uuid "10120a24-fc23-4817-a8e6-e9781f75bc84")
+		)
+		(pin "P30"
+			(uuid "d1867904-78d0-4621-9ec7-6081d3073b87")
+		)
+		(pin "124"
+			(uuid "280f71bd-6832-4c88-be10-d88ddc8cc8db")
+		)
+		(pin "S101"
+			(uuid "c266f7a4-7069-44da-92f5-046fe5ccd053")
+		)
+		(pin "S147"
+			(uuid "5a3aa08b-f105-4397-827f-d1259295bfbe")
+		)
+		(pin "S132"
+			(uuid "06f07aca-b71c-4da6-b0e1-15599b47a163")
+		)
+		(pin "S36"
+			(uuid "a32a203c-85eb-4034-b7e2-c02dc678f56b")
+		)
+		(pin "P28"
+			(uuid "02262344-0c95-4e31-aa33-99e3ede74ed6")
+		)
+		(pin "S123"
+			(uuid "8bd38c47-becf-4a63-a982-f225006054b3")
+		)
+		(pin "P20"
+			(uuid "680d4eff-6dd7-43cc-abe8-8fbb47fb6f0a")
+		)
+		(pin "S99"
+			(uuid "ab0bbed3-d938-4df8-a8a8-eab1884f2a3d")
+		)
+		(pin "S153"
+			(uuid "c3379fc9-c726-475a-9cbb-79977868eeb6")
+		)
+		(pin "P97"
+			(uuid "53455863-ef76-450a-924a-5d70ec73567f")
+		)
+		(pin "S108"
+			(uuid "b14fa692-13c6-459f-8832-7d770f8fc7d9")
+		)
+		(pin "S138"
+			(uuid "96531a5e-a2d5-4b87-a8be-fbdb247c9d60")
+		)
+		(pin "P27"
+			(uuid "55a71e72-2f5a-45e9-b2cb-238c8c7fa488")
+		)
+		(pin "S145"
+			(uuid "d1fc0709-37dc-41f0-a183-543d8aeae25c")
+		)
+		(pin "P88"
+			(uuid "0bb15d2e-c2bb-45dd-ae19-2659ddf316d3")
+		)
+		(pin "P21"
+			(uuid "bdfec9cc-000b-4365-9436-22329985470d")
+		)
+		(pin "S56"
+			(uuid "b1ee1a33-9c2a-4efb-a1ee-7085d1bc129c")
+		)
+		(pin "S146"
+			(uuid "b6e60b52-6700-4394-ad2f-f70b7142e023")
+		)
+		(pin "100"
+			(uuid "38649638-4129-4a85-9615-86e01d5da0a7")
+		)
+		(pin "122"
+			(uuid "3eb451c8-e074-4946-84d0-655a7a0869ec")
+		)
+		(pin "S64"
+			(uuid "0800fca3-9ecb-4fb7-a55a-c18a8665921d")
+		)
+		(pin "P26"
+			(uuid "f40f6d2d-4b47-477d-92d9-f5c25322a5f6")
+		)
+		(pin "108"
+			(uuid "843d0540-b523-4a93-b9f2-5b987b27aacd")
+		)
+		(pin "P15"
+			(uuid "2f4a7cdb-71c2-4678-b952-7d47e371da12")
+		)
+		(pin "S111"
+			(uuid "f848bcd8-c61c-4cef-b795-738d87569492")
+		)
+		(pin "P54"
+			(uuid "0d65d425-ea45-47e7-a8d8-52841404b858")
+		)
+		(pin "P8"
+			(uuid "f50e0459-81f3-44ae-88f9-57733ac1730d")
+		)
+		(pin "P14"
+			(uuid "be34fe2c-9c50-4055-8bc8-8ae12cc8ab70")
+		)
+		(pin "121"
+			(uuid "b9c24384-e42b-4847-8a4d-e32bd0ce4bb0")
+		)
+		(pin "P2"
+			(uuid "8d27d708-27fe-4104-ba50-1d4446ab47a9")
+		)
+		(pin "S23"
+			(uuid "d58c1786-41f3-4d88-8ee4-a0670b539cce")
+		)
+		(pin "P13"
+			(uuid "53d8b046-d1f2-437d-b357-d0bc3ab62750")
+		)
+		(pin "P22"
+			(uuid "e96894dc-5e78-43d5-acc7-dd6db9d6ec04")
+		)
+		(pin "S118"
+			(uuid "decff964-a971-455c-854a-2845935b92fc")
+		)
+		(pin "S40"
+			(uuid "e9388d43-77e2-4654-a432-0f2f7b553f61")
+		)
+		(pin "116"
+			(uuid "8363c10f-d5a3-43b8-aea9-62c460ae7c52")
+		)
+		(pin "S43"
+			(uuid "ef02345f-9da1-4272-98ac-845e5e1e9d75")
+		)
+		(pin "123"
+			(uuid "d9436e64-fb56-4ac7-acf6-3fcb9aab0a7a")
+		)
+		(pin "143"
+			(uuid "241d7861-6c94-48c9-ae53-12e61f98d367")
+		)
+		(pin "S3"
+			(uuid "25af4d09-ab8a-4755-b06c-772184132b04")
+		)
+		(pin "S77"
+			(uuid "5dc4b181-1843-4433-9038-c5d8e3ebbbc7")
+		)
+		(pin "P3"
+			(uuid "b1b18f5f-9026-4152-9094-61fcae8eee91")
+		)
+		(pin "S10"
+			(uuid "d77c3c55-4622-4e36-9670-6874095c5e72")
+		)
+		(pin "S158"
+			(uuid "2fa67272-f5d1-4bde-bc3f-c3dc5de0a2de")
+		)
+		(pin "S94"
+			(uuid "b263fe2c-0217-4708-98c4-2b191bbfabb1")
+		)
+		(pin "P24"
+			(uuid "aaf56d38-b71d-4c82-8f94-54b03bb2c7b1")
+		)
+		(pin "P64"
+			(uuid "eee91239-c415-4ca2-a59e-8f4a7e4f28d0")
+		)
+		(pin "S120"
+			(uuid "c9c1458d-206f-44c8-949f-2acb310eb2cd")
+		)
+		(pin "154"
+			(uuid "a70de25c-2fcf-41d8-b883-f6b56f229f27")
+		)
+		(pin "S100"
+			(uuid "25a84ffe-f2bb-4e8f-b7cb-ed2a6da945ff")
+		)
+		(pin "S11"
+			(uuid "6f22fed7-3d4c-4a66-953e-50cedb34baa6")
+		)
+		(pin "S54"
+			(uuid "ca0b3b39-bce6-4e33-b012-260875d889be")
+		)
+		(pin "S148"
+			(uuid "5c473ca4-4d30-4b3a-9ea3-c6c56166fbe7")
+		)
+		(pin "125"
+			(uuid "216bc5c0-734b-4d77-b27a-dd09e2f883cd")
+		)
+		(pin "P1"
+			(uuid "6ec52a3e-e201-4733-8cf0-6ff5554b9001")
+		)
+		(pin "P37"
+			(uuid "ab8f1a7a-c1aa-4daf-8484-adef5fe30304")
+		)
+		(pin "P84"
+			(uuid "acf7d029-cc61-4784-912e-1b8d2ca6fba5")
+		)
+		(pin "128"
+			(uuid "c225f969-ac36-483e-be91-15e2d2fe46e7")
+		)
+		(pin "P11"
+			(uuid "ad5c9b41-0bee-4446-845c-c96ae74b6617")
+		)
+		(pin "S31"
+			(uuid "ed475937-3f66-4471-997d-f66244cc4b05")
+		)
+		(pin "S21"
+			(uuid "e5c5564c-d8bf-4266-963d-b2e96ec134d3")
+		)
+		(pin "P42"
+			(uuid "3d394c96-7adc-48b5-853c-4513bd412cd4")
+		)
+		(pin "126"
+			(uuid "143f8653-5ca3-4bfb-8adc-401a28cc4b9a")
+		)
+		(pin "P4"
+			(uuid "90ec2663-8958-4816-88bc-77ed99354848")
+		)
+		(pin "P46"
+			(uuid "ea2a3495-b880-42eb-b4ec-2c670f863e3c")
+		)
+		(pin "P85"
+			(uuid "537de25b-afbc-4aac-9eaf-8c9f680c5622")
+		)
+		(pin "S135"
+			(uuid "cc01f898-6b8c-4838-98c2-b620673b311f")
+		)
+		(pin "P80"
+			(uuid "9f5bcaf1-153b-4c8d-8f35-7f1703b10d72")
+		)
+		(pin "S41"
+			(uuid "6a0fd627-3fba-49a3-8c8b-ac8303c8df8d")
+		)
+		(pin "S119"
+			(uuid "1d78b94d-814c-4b5f-b1cf-513b74940953")
+		)
+		(pin "P73"
+			(uuid "0e494c99-388d-4198-a880-385d59b4e013")
+		)
+		(pin "S61"
+			(uuid "9ca20527-edde-4d5e-b429-72c6834e32f6")
+		)
+		(pin "114"
+			(uuid "a32dcbe8-fec7-4b2c-94e6-cebeb40948e7")
+		)
+		(pin "138"
+			(uuid "e3358601-8759-4594-a617-e1c02bd00a01")
+		)
+		(pin "S130"
+			(uuid "6491eb18-847d-45e2-b115-e239364e4e7c")
+		)
+		(pin "113"
+			(uuid "179caa59-bab8-432d-914f-f15bd79314c5")
+		)
+		(pin "S140"
+			(uuid "6f139692-457e-4a63-9cf5-9721780a7fc9")
+		)
+		(pin "S14"
+			(uuid "4ef106a5-5c1c-46bc-b9c1-57cb53243ca2")
+		)
+		(pin "S57"
+			(uuid "3fea1f78-8f9a-4cd0-8bc1-20865851783d")
+		)
+		(pin "S149"
+			(uuid "9e5b8440-ef53-446f-8551-471f8255b6f3")
+		)
+		(pin "P38"
+			(uuid "9963ef92-0f65-4278-9f34-df42131ee516")
+		)
+		(pin "S126"
+			(uuid "5e0421f2-9926-46f1-a0ad-4a4d36a22f7e")
+		)
+		(pin "S156"
+			(uuid "bf28c639-7837-42a0-8cbc-3f3ddcde4637")
+		)
+		(pin "S32"
+			(uuid "dd46a047-f0a7-40c7-a91e-de701f2625c3")
+		)
+		(pin "S84"
+			(uuid "08874ccf-507c-4882-b7dd-2e5747e2ee50")
+		)
+		(pin "P17"
+			(uuid "dce18c85-331f-4659-bafa-599562846cc3")
+		)
+		(pin "S79"
+			(uuid "dab540d1-62ff-40c3-8fb1-5ab2750d8604")
+		)
+		(pin "S2"
+			(uuid "7dbcec28-beb6-4ae7-88ae-55e4160dfca9")
+		)
+		(pin "S78"
+			(uuid "208d46eb-b6cf-4b50-96e1-7dcfb0c76e41")
+		)
+		(pin "115"
+			(uuid "9579074e-94ab-46e9-846e-25f45b7e271f")
+		)
+		(pin "S92"
+			(uuid "cbdc8445-bafe-47d2-9c8b-af89fcdb0cd8")
+		)
+		(pin "S134"
+			(uuid "87b6815f-434d-465a-8623-3f681684a531")
+		)
+		(pin "P99"
+			(uuid "773cde39-ae08-4028-84b1-b5ac12b770b4")
+		)
+		(pin "S35"
+			(uuid "df5fbaa7-1484-4586-9b2d-7f1e04cc0db4")
+		)
+		(pin "P6"
+			(uuid "849dda76-5cc9-43e4-b2a8-c250c95619f3")
+		)
+		(pin "S93"
+			(uuid "2c752334-8919-4c55-888e-84df09b54cc3")
+		)
+		(pin "S83"
+			(uuid "de72c148-1571-42c3-b561-738129367ec3")
+		)
+		(pin "P5"
+			(uuid "d1e8c870-7da8-411d-9f7c-abd3f5b23fd0")
+		)
+		(pin "P101"
+			(uuid "1c7e0893-3ae5-4a70-b2d4-c2bbffffdfa4")
+		)
+		(pin "S157"
+			(uuid "4f6c60e1-417b-4e10-a33d-53b92b4736a5")
+		)
+		(pin "S20"
+			(uuid "a384fa50-63e6-4ec9-8400-5207ff4ae16e")
+		)
+		(pin "P89"
+			(uuid "c2369b0f-f740-4f77-8b99-bffea0569615")
+		)
+		(pin "146"
+			(uuid "7f89488e-a8d7-45be-8dab-62afefd2d05f")
+		)
+		(pin "S19"
+			(uuid "ef0972d9-f56d-4824-a4ba-2a58cba74245")
+		)
+		(pin "149"
+			(uuid "7b37fd65-38fa-4309-835c-732d3f540835")
+		)
+		(pin "145"
+			(uuid "5e858a84-2382-483d-b51b-32ec480aca44")
+		)
+		(pin "148"
+			(uuid "b9690955-6dca-4d0b-a418-03cb21da4bea")
+		)
+		(pin "144"
+			(uuid "34ed9b8d-da64-4246-a94d-1d2c99139d20")
+		)
+		(pin "S81"
+			(uuid "6aa56184-d123-490b-92db-259651d2b19d")
+		)
+		(pin "S33"
+			(uuid "54c81434-8154-47df-a2ed-546a877131a0")
+		)
+		(pin "129"
+			(uuid "57822ffc-6ef4-4f37-838d-d9a0b0c614d6")
+		)
+		(pin "S131"
+			(uuid "77b700b0-90a9-44ad-9d5a-1336b0e5e4d7")
+		)
+		(pin "P39"
+			(uuid "2dda2609-e8de-4e69-97a5-dbadc43f5a83")
+		)
+		(pin "S150"
+			(uuid "5acfe75b-ab6e-4b2b-811d-b2b82bc938a0")
+		)
+		(pin "P41"
+			(uuid "d76ab0e5-1b98-4b3f-b976-6cfe9186b1bb")
+		)
+		(pin "P19"
+			(uuid "3e7b858b-9df9-4060-a7bf-fde36b81a023")
+		)
+		(pin "S4"
+			(uuid "0cd702e8-9546-4aac-a26d-2c4ccfa00ff3")
+		)
+		(pin "S25"
+			(uuid "72570e34-505b-4dc7-869a-2c258a11bf75")
+		)
+		(pin "S124"
+			(uuid "26de5f85-361f-465f-8eb6-554f5e9e17c0")
+		)
+		(pin "132"
+			(uuid "cf5d0aeb-8329-4275-ba72-f5df051c1724")
+		)
+		(pin "155"
+			(uuid "4a437e5d-9b13-46ab-90bf-5e50c32210ff")
+		)
+		(pin "S66"
+			(uuid "98f2b740-5daa-49d6-828d-e917f7a89799")
+		)
+		(pin "120"
+			(uuid "269ccb41-5ac2-43ad-872c-927dfd17f9f8")
+		)
+		(pin "S65"
+			(uuid "314cb725-beb5-4adf-baa4-0263ab694e82")
+		)
+		(pin "130"
+			(uuid "7e223ebd-2ce4-49d7-a92f-b155db43095f")
+		)
+		(pin "S28"
+			(uuid "f6b8cfcc-8d76-4bc0-a352-9787b9f98b54")
+		)
+		(pin "P93"
+			(uuid "4525ce79-2650-49fd-b29b-e32dd2b933de")
+		)
+		(pin "S122"
+			(uuid "4aa52e91-53dd-494b-99a8-239f5b21e45d")
+		)
+		(pin "S45"
+			(uuid "e198a694-a19a-490e-ad64-34e493f281d2")
+		)
+		(pin "P34"
+			(uuid "5529b710-85de-4b7d-8290-98d623ab2a0d")
+		)
+		(pin "P74"
+			(uuid "1aedfb3d-faad-48a0-b609-db1554e44d51")
+		)
+		(pin "P67"
+			(uuid "8f34381e-c8f2-4189-8ff5-82e562cc6036")
+		)
+		(pin "S80"
+			(uuid "e7ef6e99-e9ba-4a82-a864-99a5bfd4e9f8")
+		)
+		(pin "151"
+			(uuid "4f17babd-748b-42b1-a5d0-0ce5dd0deb2b")
+		)
+		(pin "S11"
+			(uuid "a23ffa5b-a2b2-413a-b401-96773144d1e1")
+		)
+		(pin "S60"
+			(uuid "ce4a8107-a580-4a8c-a2dc-b00dacd59bd2")
+		)
+		(pin "S26"
+			(uuid "b676a9b6-3197-471e-8093-3b91c1f7dc4b")
+		)
+		(pin "S139"
+			(uuid "44e46c8c-dafe-4339-8017-ebf3483f335e")
+		)
+		(pin "133"
+			(uuid "317920c8-35e6-4228-b626-7a9fc3b8a97a")
+		)
+		(pin "S34"
+			(uuid "18ef6028-8e6b-4c2d-81d5-ba38c81c6a2c")
+		)
+		(pin "S24"
+			(uuid "b114492f-7ff1-45e0-9bcb-34acdb9576b8")
+		)
+		(pin "150"
+			(uuid "23a6a653-ae37-4cfe-9dad-b71e5a2415a6")
+		)
+		(pin "P90"
+			(uuid "149c21b3-c5b5-4181-b369-f94d43aa43a7")
+		)
+		(pin "S102"
+			(uuid "e070ac8a-4bf7-46d9-bef4-71c5bb22a6c5")
+		)
+		(pin "S39"
+			(uuid "ab6a59a1-e68e-40bf-bb00-050752ffef7c")
+		)
+		(pin "S15"
+			(uuid "3ef1c19a-29c0-4838-9ced-85447e416106")
+		)
+		(pin "P75"
+			(uuid "a71f3993-d7ed-4d17-b69b-ede8c1c9f3d8")
+		)
+		(pin "P49"
+			(uuid "18d836da-3e69-4d9b-ba9f-dbcd8a52aae7")
+		)
+		(pin "P71"
+			(uuid "082d94a6-f4e3-454a-8288-5b0d8730e7d4")
+		)
+		(pin "S95"
+			(uuid "7355346a-6bc2-460e-ad9a-3d62a91e8871")
+		)
+		(pin "P48"
+			(uuid "8364840b-30eb-4267-b1f3-f979a2df12c1")
+		)
+		(pin "S121"
+			(uuid "0e1443b1-dbd2-4355-8904-689549de8159")
+		)
+		(pin "S96"
+			(uuid "25fc8d03-e612-4747-be23-a96b4bfd9507")
+		)
+		(pin "118"
+			(uuid "9585e12a-7c85-41f2-a325-3414459a22a7")
+		)
+		(pin "117"
+			(uuid "8512feb6-a0ad-4d49-97fc-a864672b2aa7")
+		)
+		(pin "P102"
+			(uuid "74359387-a378-413a-89b6-58d391ace40a")
+		)
+		(pin "153"
+			(uuid "353057c7-f3ba-403e-bece-67f7d1915486")
+		)
+		(pin "S18"
+			(uuid "90a8b476-5e97-4743-9b8f-09b8a06e227b")
+		)
+		(pin "S22"
+			(uuid "2fb1a4ce-163c-40f1-be97-085f36ea386b")
+		)
+		(pin "112"
+			(uuid "6e812d29-02b6-414c-9d70-6ea29cd0abd0")
+		)
+		(pin "156"
+			(uuid "0d652dd6-3f5d-4d17-ae01-0f58b2610bda")
+		)
+		(pin "S55"
+			(uuid "8acff305-369e-4af2-b046-9db2ff675e0d")
+		)
+		(pin "P23"
+			(uuid "fc55f55b-8cc9-456b-a444-e50ca2dfcae2")
+		)
+		(pin "S82"
+			(uuid "1d54dbbd-6568-4293-b314-a1c457d97aa6")
+		)
+		(pin "S62"
+			(uuid "c9e6c96c-df94-4376-b5a3-8d7ecfeafe04")
+		)
+		(pin "P40"
+			(uuid "70b432db-795c-42e3-aa1f-0b95855e46fc")
+		)
+		(pin "131"
+			(uuid "f718be8a-3f08-4df5-b9e7-35ffb99bb603")
+		)
+		(pin "P63"
+			(uuid "7cf838ce-4ebf-44fa-9c94-8583e88dd9ff")
+		)
+		(pin "P62"
+			(uuid "bef22d26-57b2-4cb4-9471-1a4d66122b45")
+		)
+		(pin "S53"
+			(uuid "c6d1dc77-ccef-4eeb-9cc2-7a68f4da41b9")
+		)
+		(pin "P59"
+			(uuid "d9aeee04-e243-423a-a8c8-073bdfd98fb5")
+		)
+		(pin "S59"
+			(uuid "792e6282-3ea1-4d95-bb77-8ab1f1fe72fa")
+		)
+		(pin "S91"
+			(uuid "0a21a5a8-328a-42dd-8e7e-b9ea781eba1d")
+		)
+		(pin "127"
+			(uuid "d3bf87d0-9782-49fb-b9b4-c536cf47c237")
+		)
+		(pin "P77"
+			(uuid "eb85886f-781b-4f5b-8b03-52a08dd380c8")
+		)
+		(pin "P36"
+			(uuid "bf3a2820-474a-4aa4-8db5-bc3e90419bbc")
+		)
+		(pin "S154"
+			(uuid "e6cc35ed-c702-4d2d-90cd-a11284263eb1")
+		)
+		(pin "S127"
+			(uuid "2457017a-edda-40e4-b7d0-34fbfec801a2")
+		)
+		(pin "S117"
+			(uuid "9e1fa789-46b2-4232-8164-4947d46bc4c2")
+		)
+		(pin "S137"
+			(uuid "237318f1-23f1-4d2b-af52-19d3fc8609f1")
+		)
+		(pin "S63"
+			(uuid "f51b3af8-7d40-4b3c-bc6c-5452bd2cc22e")
+		)
+		(pin "S58"
+			(uuid "c4bb2b96-10c8-489b-805c-113603a67232")
+		)
+		(pin "S116"
+			(uuid "2fd0f4bf-0e0e-4e7e-b6f8-5ce672641303")
+		)
+		(pin "S16"
+			(uuid "2227d96a-511a-493c-b878-97765ed808d6")
+		)
+		(pin "P25"
+			(uuid "9f00381f-4583-4198-81d2-0997087c71fc")
+		)
+		(pin "P98"
+			(uuid "c7f1f99f-5f67-408a-8f4f-dfb17869854f")
+		)
+		(pin "141"
+			(uuid "fb68e544-b77c-44ae-8052-dad8083c6bc8")
+		)
+		(pin "S1"
+			(uuid "7413e3a0-f3d8-4732-98cb-3d4e337b515b")
+		)
+		(pin "S67"
+			(uuid "bcf4616d-cc34-4a08-acea-5e818a161a31")
+		)
+		(pin "110"
+			(uuid "f6102477-58d1-41d5-89d7-5d0a8742a9ed")
+		)
+		(pin "P29"
+			(uuid "b282342e-a3d6-4fbe-a93d-7413b0835698")
+		)
+		(pin "P66"
+			(uuid "05f2a023-5890-4fa0-901e-a8896b0b5309")
+		)
+		(pin "P57"
+			(uuid "86a74cdf-83de-4481-aad5-d6300cbae3a6")
+		)
+		(pin "P87"
+			(uuid "c30cf97b-4241-4471-a5cd-7dd96b6303bd")
+		)
+		(pin "S5"
+			(uuid "195505b9-2fd8-472c-9b4a-8dbcb8fee9fa")
+		)
+		(pin "S30"
+			(uuid "d4754abe-8e89-400d-91ee-dad793ed0b0e")
+		)
+		(pin "147"
+			(uuid "a1e6e7a2-03bd-4530-93fd-1c9b92e862c1")
+		)
+		(pin "S27"
+			(uuid "1b9e9b68-794d-4ea2-afc7-0ef003e61610")
+		)
+		(pin "P83"
+			(uuid "64420507-f211-47e4-a51a-d74b30c0d685")
+		)
+		(pin "P68"
+			(uuid "2a878604-af2c-4499-889c-87a697466887")
+		)
+		(pin "S75"
+			(uuid "52ee5241-cfe8-47f7-b541-58cb3bd27985")
+		)
+		(pin "P44"
+			(uuid "3ddf6c82-a794-46a0-b720-ee7f571c1717")
+		)
+		(pin "P47"
+			(uuid "ddbbcc4e-3a07-4173-aafc-fd25c2cc9f8b")
+		)
+		(pin "S6"
+			(uuid "07ae5407-0b61-401b-be83-b55e30daa8f0")
+		)
+		(pin "S76"
+			(uuid "9e3b65e1-c433-4cf1-91ac-d7cbed9c6ef8")
+		)
+		(pin "S152"
+			(uuid "0d7947e5-7bcf-43c0-b6e9-5829ab0977a6")
+		)
+		(pin "P35"
+			(uuid "88a0b619-6ddc-4f60-a172-420f2447375f")
+		)
+		(pin "S44"
+			(uuid "d7a99b6b-60d1-4ea3-8d5f-037873371333")
+		)
+		(pin "P50"
+			(uuid "c46fa88f-3ab7-4d0d-8635-835cb204f147")
+		)
+		(pin "P7"
+			(uuid "979a416b-69ab-4cff-8a59-968042ed77f8")
+		)
+		(pin "142"
+			(uuid "94ae93a1-70a4-449e-accf-e4d610ffd5d2")
+		)
+		(pin "P43"
+			(uuid "d831023c-896f-4db0-9d00-594c4ffdead9")
+		)
+		(pin "P58"
+			(uuid "e9e35ab7-b4b2-459a-be35-ff21352f0b25")
+		)
+		(pin "S155"
+			(uuid "74e26318-5c9e-4c81-80b6-171454ef14e6")
+		)
+		(pin "139"
+			(uuid "0bba9e8f-222a-4057-a456-4e3166e4d1e9")
+		)
+		(pin "S115"
+			(uuid "f0ed7b65-18cf-4a51-a971-6a887dd88210")
+		)
+		(pin "P10"
+			(uuid "2a17de95-052a-4bf7-bde3-69d4238befa4")
+		)
+		(pin "140"
+			(uuid "e08386db-2d9f-4a05-9984-ef47874a0866")
+		)
+		(instances
+			(project ""
+				(path "/52e17595-4898-434e-9340-2e4cdcba251f"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
